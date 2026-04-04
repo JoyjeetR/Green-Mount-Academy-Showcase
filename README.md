@@ -82,17 +82,44 @@ The platform is divided into three main modules:
 
 ## 📸 Project Preview
 
-```
-![Home](screenshot/homepage.PNG)
-![Gallery](screenshot/gallery.PNG)
-![Contact](screenshot/contact.PNG)
-![Branches](screenshot/branches.PNG)
-![Login](screenshot/login.PNG)
-![Student Dashboard](screenshot/student_dashboard.PNG)
-![Admin Main Page](screenshot/admin1.PNG)
-![Branch Admin Student Page](screenshot/admin2.PNG)
-```
+A visual walkthrough of the platform showcasing the public website, student portal, and admin system.
+
 ---
+
+### 🌐 Public Website
+
+![Homepage](./screenshots/homepage.PNG)
+*Landing page with branding, navigation, and key highlights*
+
+![Gallery](./screenshots/gallery.PNG)
+*Organized gallery showcasing school activities and campus life*
+
+![Contact Page](./screenshots/contact.PNG)
+*Enquiry form with contact details for admissions*
+
+![Branches](./screenshots/branches.PNG)
+*Branch listing with location details and embedded maps*
+
+---
+
+### 🎓 Student Portal
+
+![Login Page](./screenshots/login.PNG)
+*Secure login for students using admission credentials*
+
+![Student Dashboard](./screenshots/student_dashboard.PNG)
+*Dashboard displaying profile, fees, and academic summary*
+
+---
+
+### 🛠️ Admin Panel
+
+![Admin Dashboard](./screenshots/admin1.PNG)
+*Overview of students, enquiries, and system activity*
+
+![Student Management](./screenshots/admin2.PNG)
+*Admin interface for managing student records and data*
+
 
 ## 🎯 Purpose
 
