@@ -104,7 +104,7 @@ A visual walkthrough of the platform showcasing the public website, student port
 
 ### 🎓 Student Portal
 
-![Login Page](./screenshots/login.PNG)
+![Login Page](./screenshots/login.png)
 *Secure login for students using admission credentials*
 
 ![Student Dashboard](./screenshots/student_dashboard.PNG)
@@ -114,11 +114,12 @@ A visual walkthrough of the platform showcasing the public website, student port
 
 ### 🛠️ Admin Panel
 
-![Admin Dashboard](./screenshots/admin1.PNG)
+![Admin Dashboard](./screenshots/admin1.png)
 *Overview of students, enquiries, and system activity*
 
-![Student Management](./screenshots/admin2.PNG)
+![Student Management](./screenshots/admin2.png)
 *Admin interface for managing student records and data*
+
 
 
 ## 🎯 Purpose
