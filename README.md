@@ -83,9 +83,6 @@ The platform is divided into three main modules:
 ## 📸 Project Preview
 
 ```
-![Home](./screenshots/home.png)
-![Dashboard](./screenshots/dashboard.png)
-```
 ![Home](screenshot/homepage.PNG)
 ![Gallery](screenshot/gallery.PNG)
 ![Contact](screenshot/contact.PNG)
@@ -94,7 +91,7 @@ The platform is divided into three main modules:
 ![Student Dashboard](screenshot/student_dashboard.PNG)
 ![Admin Main Page](screenshot/admin1.PNG)
 ![Branch Admin Student Page](screenshot/admin2.PNG)
-
+```
 ---
 
 ## 🎯 Purpose
