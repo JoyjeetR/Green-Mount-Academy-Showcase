@@ -82,14 +82,18 @@ The platform is divided into three main modules:
 
 ## 📸 Project Preview
 
-*(Add screenshots inside a `/screenshots` folder and link them below)*
-
-Example:
-
 ```
 ![Home](./screenshots/home.png)
 ![Dashboard](./screenshots/dashboard.png)
 ```
+![Home](screenshot/homepage.PNG)
+![Gallery](screenshot/gallery.PNG)
+![Contact](screenshot/contact.PNG)
+![Branches](screenshot/branches.PNG)
+![Login](screenshot/login.PNG)
+![Student Dashboard](screenshot/student_dashboard.PNG)
+![Admin Main Page](screenshot/admin1.PNG)
+![Branch Admin Student Page](screenshot/admin2.PNG)
 
 ---
 
