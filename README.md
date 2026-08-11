@@ -88,7 +88,7 @@ A visual walkthrough of the platform showcasing the public website, student port
 
 ### 🌐 Public Website
 
-![Homepage](./screenshots/homepage.PNG)
+![Homepage](./screenshots/GMA-Home.PNG)
 *Landing page with branding, navigation, and key highlights*
 
 ![Gallery](./screenshots/gallery.PNG)
@@ -97,8 +97,11 @@ A visual walkthrough of the platform showcasing the public website, student port
 ![Contact Page](./screenshots/contact.PNG)
 *Enquiry form with contact details for admissions*
 
-![Branches](./screenshots/branches.PNG)
+![Branches](./screenshots/GMA-Branches.PNG)
 *Branch listing with location details and embedded maps*
+
+![Branches](./screenshots/GMA-About.PNG)
+*About School and history of the school*
 
 ---
 
