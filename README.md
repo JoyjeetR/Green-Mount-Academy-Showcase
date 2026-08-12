@@ -2,7 +2,7 @@
 
 A fully functional, database-driven school management website designed for real-world academic workflows.
 
-🌐 **Live Demo:** *(Add your domain here)*
+🌐 **Live Website:** *(greenmountacademy.in)*
 
 ---
 
