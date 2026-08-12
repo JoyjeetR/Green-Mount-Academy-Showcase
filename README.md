@@ -80,47 +80,41 @@ The platform is divided into three main modules:
 
 ---
 
-## 📸 Project Preview
-
-A visual walkthrough of the platform showcasing the public website, student portal, and admin system.
-
----
-
 ### 🌐 Public Website
 
-![Homepage](./screenshots/GMA-Home.PNG)
+![Homepage](https://github.com/JoyjeetR/Green-Mount-Academy-Showcase/blob/main/screenshots/GMA-Home.png)
 *Landing page with branding, navigation, and key highlights*
 
-![Gallery](./screenshots/gallery.PNG)
+![Gallery](https://github.com/JoyjeetR/Green-Mount-Academy-Showcase/blob/main/screenshots/gallery.PNG)
 *Organized gallery showcasing school activities and campus life*
 
-![Contact Page](./screenshots/contact.PNG)
+![Contact Page](https://github.com/JoyjeetR/Green-Mount-Academy-Showcase/blob/main/screenshots/contact.PNG)
 *Enquiry form with contact details for admissions*
 
-![Branches](./screenshots/GMA-Branches.PNG)
+![Branches](https://github.com/JoyjeetR/Green-Mount-Academy-Showcase/blob/main/screenshots/GMA-Branches.PNG)
 *Branch listing with location details and embedded maps*
 
-![Branches](./screenshots/GMA-About.PNG)
+![Branches](https://github.com/JoyjeetR/Green-Mount-Academy-Showcase/blob/main/screenshots/GMA-About.PNG)
 *About School and history of the school*
 
 ---
 
 ### 🎓 Student Portal
 
-![Login Page](./screenshots/login.png)
+![Login Page](https://github.com/JoyjeetR/Green-Mount-Academy-Showcase/blob/main/screenshots/login.png)
 *Secure login for students using admission credentials*
 
-![Student Dashboard](./screenshots/student_dashboard.PNG)
+![Student Dashboard](https://github.com/JoyjeetR/Green-Mount-Academy-Showcase/blob/main/screenshots/student_dashboard.PNG)
 *Dashboard displaying profile, fees, and academic summary*
 
 ---
 
 ### 🛠️ Admin Panel
 
-![Admin Dashboard](./screenshots/admin1.png)
+![Admin Dashboard](https://github.com/JoyjeetR/Green-Mount-Academy-Showcase/blob/main/screenshots/admin1.png)
 *Overview of students, enquiries, and system activity*
 
-![Student Management](./screenshots/admin2.png)
+![Student Management](https://github.com/JoyjeetR/Green-Mount-Academy-Showcase/blob/main/screenshots/admin2.png)
 *Admin interface for managing student records and data*
 
 
