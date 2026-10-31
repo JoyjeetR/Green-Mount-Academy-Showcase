@@ -1,4 +1,4 @@
-# 🎓 Green Mount Academy School Website
+# +2 Green Mount Academy School Website
 
 A fully functional, database-driven school management website designed for real-world academic workflows.
 
@@ -6,7 +6,7 @@ A fully functional, database-driven school management website designed for real-
 
 ---
 
-## 📌 Overview
+##  Overview
 
 Green Mount Academy's website is a complete digital platform that combines:
 
@@ -18,22 +18,22 @@ It is built for **actual day-to-day school operations**, not just presentation.
 
 ---
 
-## 🚀 Key Highlights
+## Key Highlights
 
-* 📱 Fully responsive (Mobile + Desktop)
-* 🌙 Light & Dark mode support (Student Portal)
-* 📩 WhatsApp enquiry integration
-* ⚡ Fast and optimized performance
-* 🏫 Multi-branch support system
-* 🔐 Secure authentication system
+*  Fully responsive (Mobile + Desktop)
+*  Light & Dark mode support (Student Portal)
+*  WhatsApp enquiry integration
+*  Fast and optimized performance
+*  Multi-branch support system
+*  Secure authentication system
 
 ---
 
-## 🧩 System Architecture
+##  System Architecture
 
 The platform is divided into three main modules:
 
-### 🌐 Public Website
+###  Public Website
 
 * School introduction and branding
 * About, Gallery, Branches, Contact pages
@@ -42,7 +42,7 @@ The platform is divided into three main modules:
 
 ---
 
-### 🎓 Student Portal
+###  Student Portal
 
 * Secure login using admission credentials
 * Dashboard with profile, fees, and results
@@ -52,7 +52,7 @@ The platform is divided into three main modules:
 
 ---
 
-### 🛠️ Admin Panel
+###  Admin Panel
 
 * Admin authentication system
 * Dashboard with key metrics
@@ -62,7 +62,7 @@ The platform is divided into three main modules:
 
 ---
 
-## 🗄️ Data & Backend System
+##  Data & Backend System
 
 * Centralized database-driven architecture
 * Dynamic student, fee, and result management
@@ -80,7 +80,7 @@ The platform is divided into three main modules:
 
 ---
 
-### 🌐 Public Website
+###  Public Website
 
 ![Homepage](https://github.com/JoyjeetR/Green-Mount-Academy-Showcase/blob/main/screenshots/GMA-Home.png)
 *Landing page with branding, navigation, and key highlights*
@@ -99,7 +99,7 @@ The platform is divided into three main modules:
 
 ---
 
-### 🎓 Student Portal
+###  Student Portal
 
 ![Login Page](https://github.com/JoyjeetR/Green-Mount-Academy-Showcase/blob/main/screenshots/login.png)
 *Secure login for students using admission credentials*
@@ -109,7 +109,7 @@ The platform is divided into three main modules:
 
 ---
 
-### 🛠️ Admin Panel
+###  Admin Panel
 
 ![Admin Dashboard](https://github.com/JoyjeetR/Green-Mount-Academy-Showcase/blob/main/screenshots/admin1.png)
 *Overview of students, enquiries, and system activity*
@@ -119,7 +119,7 @@ The platform is divided into three main modules:
 
 
 
-## 🎯 Purpose
+##  Purpose
 
 This platform was developed to:
 
@@ -130,7 +130,7 @@ This platform was developed to:
 
 ---
 
-## 🔒 Source Code Access
+##  Source Code Access
 
 This repository is intended for **showcase purposes only**.
 
@@ -140,22 +140,21 @@ For collaboration or access requests, please contact me directly.
 
 ---
 
-## 📌 Deployment
+##  Deployment
 
 * Hosted on a live server with domain integration
 * Configured using standard hosting (cPanel / similar)
 
 ---
 
-## 👨‍💻 Developer
+##  Developer
 
 **Joyjeet Roy**
-📧 *(Add your email)*
-🌐 *(Add portfolio if available)*
+ *royjoyjeet2006@gmail.com*
 
 ---
 
-## ⭐ Future Improvements
+##  Future Improvements
 
 * Add real-time notifications
 * Online fee payment integration
@@ -163,7 +162,7 @@ For collaboration or access requests, please contact me directly.
 
 ---
 
-## 📄 License
+## License
 
 This project is currently for demonstration and internal usage.
 License can be added if made public.
